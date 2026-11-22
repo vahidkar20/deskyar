@@ -130,7 +130,7 @@ code-signing certificates to open-source projects in the project's own name.
 
 What is signed
   NexDesk-<version>-x64.msi            signed
-  NexDesk-<version>-x86_64.exe         signed
+  NexDesk-<version>-x64.exe             signed
   NexDesk.exe (inside the payload)     signed
   librustdesk.dll (inside the payload) signed
   dylib_virtual_display.dll            signed

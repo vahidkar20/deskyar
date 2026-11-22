@@ -27,7 +27,7 @@ NEXDESK_UPDATE_PUBKEY = 2026-11:<64 hex>
 # 1) نسخه را در Cargo.toml و Cargo.lock و pubspec بالا ببرید، بیلد بگیرید
 # 2) مانیفست را بسازید و امضا کنید
 python tools/nexdesk_update/publish.py \
-  --exe dist/NexDesk-1.5.4-x86_64.exe \
+  --exe dist/NexDesk-1.5.4-x64.exe \
   --key 2026-11:%USERPROFILE%/.nexdesk/update-signing.key \
   --notes-fa notes.fa.txt --notes-en notes.en.txt \
   --min-supported 1.5.0 \
@@ -41,7 +41,7 @@ python tools/nexdesk_update/publish.py \
 ## ۳. آپلود روی سایت
 
 ```
-https://nexdesk.ir/updates/NexDesk-1.5.4-x86_64.exe
+https://nexdesk.ir/updates/NexDesk-1.5.4-x64.exe
 https://nexdesk.ir/updates/windows.json
 ```
 

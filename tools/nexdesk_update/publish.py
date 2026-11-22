@@ -12,7 +12,7 @@ Usage
 
     # 2. every release: build the manifest next to the exe
     python tools/nexdesk_update/publish.py \
-        --exe dist/NexDesk-1.5.4-x86_64.exe \
+        --exe dist/NexDesk-1.5.4-x64.exe \
         --key 2026-11:%USERPROFILE%/.nexdesk/update-signing.key \
         --notes-fa notes.fa.txt --notes-en notes.en.txt \
         --min-supported 1.5.0 \
@@ -181,7 +181,7 @@ def cmd_publish(args) -> None:
 
     match = re.search(r"-(\d+\.\d+\.\d+)-", exe.name)
     if not match:
-        sys.exit("error: cannot read the version from the file name (expected ...-1.5.4-x86_64.exe)")
+        sys.exit("error: cannot read the version from the file name (expected ...-1.5.4-x64.exe)")
     version = match.group(1)
     if not VERSION_RE.match(version):
         sys.exit(f"error: version {version} is not x.y.z")

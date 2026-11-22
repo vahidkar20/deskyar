@@ -19,7 +19,7 @@ Releases are published at
 | Platform | File | Notes |
 |---|---|---|
 | Windows | `NexDesk-<version>-x64.msi` | **Recommended.** A normal installer; appears in Apps & features and uninstalls cleanly. |
-| Windows | `NexDesk-<version>-x86_64.exe` | Portable. Unpacks to `%LOCALAPPDATA%\nexdesk` and runs without installing. |
+| Windows | `NexDesk-<version>-x64.exe` | Portable. Unpacks to `%LOCALAPPDATA%\nexdesk` and runs without installing. |
 | Android | `NexDesk-<version>-android-universal.apk` | Universal APK, arm64 / arm / x64. |
 
 Each release ships `SHA256SUMS.txt`. Verify a download before running it:

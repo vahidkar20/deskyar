@@ -110,9 +110,9 @@ jobs:
             echo "::error::could not read the version from Cargo.toml"
             exit 1
           fi
-          # Asset name must match `nexdesk::asset_name()` and the URL the
-          # updater builds: <product>-<version>-<arch>.exe
-          ARTIFACT_NAME="NexDesk-${VERSION}-x86_64.exe"
+          # Human-facing asset name. The updater follows the URL in the
+          # manifest, so the name only has to match what the site publishes.
+          ARTIFACT_NAME="NexDesk-${VERSION}-x64.exe"
           # The MSI is the primary download: a real installer, no self-extracting
           # stub, and the thing Windows shows as an installed application.
           MSI_NAME="NexDesk-${VERSION}-x64.msi"
